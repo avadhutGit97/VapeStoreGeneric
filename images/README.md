@@ -1,4 +1,4 @@
-# ThamesVape Images Guide
+# VapeStore Images Guide
 
 Add images whenever you are ready. The site falls back cleanly in this order:
 1. **Flavour image** (`images/products/<category>/<brand-slug>/<model-slug>/<flavour>-<puffs-or-size>[-<nicotine>].svg`)

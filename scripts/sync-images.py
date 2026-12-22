@@ -135,12 +135,12 @@ def main() -> None:
         " * Offline / file:// fallback mirror of data/products.json.\n"
         " * Regenerated automatically by scripts/sync-images.py\n"
         " */\n"
-        f"window.THAMESVAPE_CATALOG = {json.dumps(data, ensure_ascii=False)};\n"
+        f"window.VapeStore_CATALOG = {json.dumps(data, ensure_ascii=False)};\n"
     )
     PRODUCTS_JS.write_text(js_content, encoding="utf-8")
 
     readme_lines = [
-        "# ThamesVape Images Guide",
+        "# VapeStore Images Guide",
         "",
         "Add images whenever you are ready. The site falls back cleanly in this order:",
         "1. **Flavour image** (`images/products/<category>/<brand-slug>/<model-slug>/<flavour>-<puffs-or-size>[-<nicotine>].svg`)",
