@@ -1,4 +1,4 @@
-# VapeStore
+# ABC Vape
 
 ## Live Website
 **[View Live Website](https://avadhutgit97.github.io/VapeStoreGeneric/)**

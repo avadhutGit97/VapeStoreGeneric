@@ -8,7 +8,7 @@
     };
 
     const STORE_DEFAULTS = {
-        name: 'VapeStore',
+        name: 'ABC Vape',
         currency: '$',
         freeShippingQualifier: 100,
         standardShippingPercentage: 15,
@@ -149,7 +149,7 @@
     }
 
     function getBrandPlaceholderImage(brandName, subLabel = '') {
-        const label = String(brandName || 'VapeStore').trim();
+        const label = String(brandName || 'ABC Vape').trim();
         const fontSize = label.length > 22 ? 19 : label.length > 15 ? 23 : 30;
         const safeLabel = escapeHtml(label);
         const safeSub = escapeHtml(subLabel || 'BRAND PLACEHOLDER');
@@ -170,7 +170,7 @@
     }
 
     function getProductPlaceholderImage(product) {
-        const brand = String((product && product.brand) || 'VapeStore').trim();
+        const brand = String((product && product.brand) || 'ABC Vape').trim();
         const flavour = String(getFlavourName(product) || product.name || '').trim();
         const props = (product && product.properties) || {};
         const option = props.Puffs || props['Pod Type'] || props.Size || '';
@@ -503,7 +503,7 @@
         const stepMeta = getCategoryStepMeta(categoryCode);
 
         items.forEach((prod) => {
-            const brand = prod.brand || 'VapeStore';
+            const brand = prod.brand || 'ABC Vape';
             const optionLabel = stepMeta.getOptionLabel(prod);
             const modelTitle = prod.model || brand;
             const prodNic = (prod.properties && (prod.properties.Nicotine || prod.properties.nicotine)) || '';
@@ -877,8 +877,8 @@
                             <li class="nav-item"><a class="nav-link mx-1 ${currentPage === 'contact' ? 'text-success font-weight-bold' : 'text-white'}" href="contact.html">Contact Us</a></li>
                         </ul>
                         <div class="tv-header-meta small font-weight-bold text-light">
-                            <a href="tel:5193545151" class="text-light text-nowrap">
-                                <i class="fa-solid fa-phone text-success mr-1"></i>+1777777                            </a>
+                            <a href="tel:+1777777" class="text-light text-nowrap">
+                                <i class="fa-solid fa-phone text-success mr-1"></i>+1777777</a>
                             <span class="text-nowrap" style="color: #d4f039;">
                                 <i class="fa-solid fa-clock text-success mr-1"></i>7:30 AM - 11:00 PM
                             </span>
@@ -941,7 +941,7 @@
             <!-- Mobile Store Info Bar -->
             <div class="d-lg-none tv-mobile-info-bar">
                 <span><i class="fa-solid fa-location-dot text-success mr-1"></i>ABC st, Town Name, ON</span>
-                <a href="tel:5193545151" class="text-light font-weight-bold"><i class="fa-solid fa-phone text-success mr-1"></i>(519) 354-5151</a>
+                <a href="tel:+1777777" class="text-light font-weight-bold"><i class="fa-solid fa-phone text-success mr-1"></i>+1777777</a>
             </div>
 
             <!-- Mobile Search Form -->
@@ -960,8 +960,8 @@
             <div class="text-center py-1 px-2" style="background-color: #f1f5f9; font-size: 0.82rem; font-weight: 600; color: #0f172a;">
                 <i class="fa-solid fa-truck-fast text-success mr-1"></i>
                 We deliver in Town Name — Call
-                <a href="tel:5193545151" class="text-dark font-weight-bold text-nowrap ml-1">
-                    <i class="fa-solid fa-phone text-success mr-1"></i>+1777777                </a>
+                <a href="tel:+1777777" class="text-dark font-weight-bold text-nowrap ml-1">
+                    <i class="fa-solid fa-phone text-success mr-1"></i>+1777777</a>
             </div>
         `;
 
@@ -1025,14 +1025,14 @@
                         </div>
                     </div>
                     <p class="text-muted small mb-0 d-none">
-                        VapeStore is your premier destination for high-capacity disposable vapes, premium salt nicotine e-liquids, pod systems, and accessories. 100% authentic inventory sourced directly from trusted manufacturers.
+                        ABC Vape is your premier destination for high-capacity disposable vapes, premium salt nicotine e-liquids, pod systems, and accessories. 100% authentic inventory sourced directly from trusted manufacturers.
                     </p>
                 </div>
 
                 <div class="col-12 col-md-6 d-flex flex-column justify-content-center align-items-md-end">
                     <ul class="list-unstyled small text-light mb-3 text-md-right">
                         <li class="mb-1"><i class="fa-solid fa-location-dot text-success mr-2"></i>ABC st, Town Name, ON</li>
-                        <li class="mb-1"><i class="fa-solid fa-phone text-success mr-2"></i><a href="tel:5193545151" class="text-light">(519) 354-5151</a></li>
+                        <li class="mb-1"><i class="fa-solid fa-phone text-success mr-2"></i><a href="tel:+1777777" class="text-light">+1777777</a></li>
                         <li><i class="fa-solid fa-clock text-success mr-2"></i>Store Hours: 7:30 AM - 11:00 PM</li>
                     </ul>
                     <div class="d-flex flex-wrap justify-content-center justify-content-md-end">
@@ -1046,7 +1046,7 @@
             <div class="row no-gutters border-top py-1" style="border-color: #1f2937 !important;">
                 <div class="col-12 text-center">
                     <p class="text-muted m-0" style="font-size: 0.72rem;">
-                        &copy; 2026 VapeStore Store. All Rights Reserved.
+                        &copy; 2026 ABC Vape. All Rights Reserved.
                     </p>
                 </div>
             </div>
@@ -1060,7 +1060,7 @@
                 const emailVal = emailInput ? emailInput.value.trim() : '';
                 if (!emailVal) return;
                 emailInput.value = '';
-                showToast(`Subscribed ${emailVal} to VapeStore VIP updates!`, 'success');
+                showToast(`Subscribed ${emailVal} to ABC Vape VIP updates!`, 'success');
             });
         }
     }
@@ -1094,7 +1094,7 @@
                     </ul>
                 </nav>
                 <p class="small text-muted mb-0">
-                    Under Health Canada regulations and provincial law, you must be of legal smoking/vaping age (19+) to view and purchase products on VapeStore.
+                    Under Health Canada regulations and provincial law, you must be of legal smoking/vaping age (19+) to view and purchase products on ABC Vape.
                 </p>
             </div>
             <div id="modal_regret_wrapper" class="content_wrapper" style="display: none;">
@@ -1106,7 +1106,7 @@
                     </ul>
                 </nav>
                 <p class="text-muted">
-                    You must be 19 years of age or older to enter VapeStore. Nicotine products are restricted to adults only.
+                    You must be 19 years of age or older to enter ABC Vape. Nicotine products are restricted to adults only.
                 </p>
             </div>
         `;
@@ -1202,7 +1202,7 @@
                     <div>
                         <div class="d-flex justify-content-between align-items-center mb-1">
                             <span class="small font-weight-bold text-uppercase" style="color: #10b981; letter-spacing: 0.5px;">
-                                ${escapeHtml(product.brand || 'VapeStore')}
+                                ${escapeHtml(product.brand || 'ABC Vape')}
                             </span>
                             <span class="small text-muted font-weight-bold">${escapeHtml(product.categoryName || '')}</span>
                         </div>
@@ -1554,7 +1554,7 @@
 
                 updateInlinePlaceholder(state.q ? 'Refine these search results...' : 'Search all products, brands, flavours...');
                 if (headingEl) {
-                    headingEl.textContent = state.q ? `Search Results: "${state.q}"` : 'All VapeStore Products';
+                    headingEl.textContent = state.q ? `Search Results: "${state.q}"` : 'All ABC Vape Products';
                 }
                 if (subheadingEl) {
                     subheadingEl.textContent = '100% Authentic Canadian Vaping Supplies';
@@ -1994,7 +1994,7 @@
             return;
         }
 
-        document.title = `VapeStore - ${product.name}`;
+        document.title = `ABC Vape - ${product.name}`;
         const currency = catalog.store.currency;
         const freeShip = catalog.store.freeShippingQualifier;
 
@@ -2074,7 +2074,7 @@
                         <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap">
                             <div>
                                 <span class="text-uppercase font-weight-bold small text-success mr-2" style="letter-spacing: 1px;">
-                                    ${escapeHtml(product.brand || 'VapeStore')}
+                                    ${escapeHtml(product.brand || 'ABC Vape')}
                                 </span>
                                 <span class="badge badge-light border text-muted">${escapeHtml(product.categoryName || '')}</span>
                             </div>
@@ -2363,7 +2363,7 @@
                             <div>
                                 <p class="font-weight-bold text-dark mb-1">Call to Place Your Order</p>
                                 <p class="mb-0 text-dark">
-                                    Please call the store at <a href="tel:5193545151" class="font-weight-bold text-success text-nowrap">(519) 354-5151</a> to place your order.
+                                    Please call the store at <a href="tel:+1777777" class="font-weight-bold text-success text-nowrap">+1777777</a> to place your order.
                                 </p>
                             </div>
                         </div>
@@ -2607,7 +2607,7 @@
                     <span class="badge badge-success font-weight-bold px-2 py-1 mb-2">ORDER CONFIRMED</span>
                     <h2 class="h4 font-weight-bold text-uppercase mb-2">Order Confirmation</h2>
                     <p class="text-muted mb-0">
-                        Thank you for shopping with VapeStore, <strong>${escapeHtml(order.fullName)}</strong>. A confirmation summary for <strong>${escapeHtml(order.email)}</strong> has been saved to your Order Tracking history.
+                        Thank you for shopping with ABC Vape, <strong>${escapeHtml(order.fullName)}</strong>. A confirmation summary for <strong>${escapeHtml(order.email)}</strong> has been saved to your Order Tracking history.
                     </p>
                 </div>
 
